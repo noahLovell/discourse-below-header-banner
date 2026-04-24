@@ -1,0 +1,25 @@
+.below-header-banner {
+  position: absolute;
+  min-height: 27px; // 35px visual height - 8px vertical padding
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  justify-content: center;
+  font-size: 14px;
+  padding: 4px 8px;
+  font-weight: bold;
+  cursor: pointer;
+
+  &_content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+  }
+}
+
+// Add margin to welcome-banner when below-header-banner is present
+body:not(.admin-interface):has(.below-header-banner) .welcome-banner {
+  margin-top: 35px; // Matches the visual height of the banner
+}
